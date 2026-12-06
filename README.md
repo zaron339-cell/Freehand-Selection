@@ -19,7 +19,7 @@
 
 要求 **Android 8.0（API 26）及以上**，以及支持图片输入的模型服务。
 
-1. 下载并安装 [0.5.0 调试版 APK](https://github.com/zaron339-cell/Freehand-Selection/raw/refs/heads/main/dist/freehand-selection-0.5.0-debug.apk)。这是当前仓库提供的调试构建。
+1. 下载并安装 [0.5.0 调试版 APK](https://github.com/zaron339-cell/Freehand-Selection/releases/download/v0.5.0/freehand-selection-0.5.0-debug.apk)。这是在 GitHub Releases 发布的调试构建。
 2. 打开「AI 模型设置」，选择预设或新建配置，填写你自己的 API Key、模型及地址。可先用「测试图片连接」检查连接，再保存。
 3. 点「开启悬浮球」，按系统提示授权悬浮窗与屏幕捕获。
 4. 切到需要阅读的应用，点悬浮球，沿目标内容自由圈选。
