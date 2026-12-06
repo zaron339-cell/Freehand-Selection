@@ -4,7 +4,7 @@
 
 ## 安装和配置
 
-安装 `dist/freehand-selection-0.5.0-debug.apk`，使用原项目调试签名，可覆盖旧版。目标支持 Android 8.0（API 26）及以上；已验证的系统见验证记录。
+下载并安装 [0.5.0 调试版 APK](https://github.com/zaron339-cell/Freehand-Selection/releases/download/v0.5.0/freehand-selection-0.5.0-debug.apk)，使用原项目调试签名，可覆盖旧版。目标支持 Android 8.0（API 26）及以上；已验证的系统见验证记录。
 
 1. 在主页点「AI 模型设置」。
 2. 免费路线选择「智谱免费」，到 [智谱开放平台](https://bigmodel.cn/)注册并创建自己的 API Key，粘贴到应用中。预设模型为 `glm-4.6v-flash`，地址和模型名已填好。
