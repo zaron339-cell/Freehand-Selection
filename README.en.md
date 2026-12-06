@@ -19,7 +19,7 @@ Translate a passage, understand a diagram, or ask follow-up questions while read
 
 Requires **Android 8.0 (API 26) or later** and a model that accepts images.
 
-1. Download and install the [0.5.0 debug APK](https://github.com/zaron339-cell/Freehand-Selection/raw/refs/heads/main/dist/freehand-selection-0.5.0-debug.apk). This is the debug build provided in the repository.
+1. Download and install the [0.5.0 debug APK](https://github.com/zaron339-cell/Freehand-Selection/releases/download/v0.5.0/freehand-selection-0.5.0-debug.apk). This debug build is published on GitHub Releases.
 2. Open model settings (「AI 模型设置」). Choose a preset or create a configuration with your own API key, model ID, and endpoint. Use the image connection test, then save.
 3. Enable the floating button (「开启悬浮球」) and grant overlay and screen capture permissions when prompted.
 4. Switch to your content, tap the floating button, and draw around the area you want to ask about.
